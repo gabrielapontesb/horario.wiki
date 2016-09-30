@@ -52,6 +52,7 @@ implementadas e acompanhadas até a sua conclusão;
 ## Documentos
 ###Project Model Canvas
 ![](https://github.com/gabrielapontesb/horario/blob/master/Documents/Canvas%20Hor%C3%A1rio%20escolar.png)
+O Canvas é uma ferramenta prática que vai te permitir enxergar todos os aspectos fundamentais de um modelo de negócios em apenas uma folha.
 ###Cronograma macro de sprints:
  datas dos sprints.
 ###Backlog de histórias de usuário: 
