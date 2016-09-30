@@ -51,7 +51,7 @@ implementadas e acompanhadas até a sua conclusão;
 
 ## Documentos
 ###Project Model Canvas
-Tem o objetivo de 
+![](https://github.com/gabrielapontesb/horario/blob/master/Documents/Canvas%20Hor%C3%A1rio%20escolar.png)
 ###Cronograma macro de sprints:
  datas dos sprints.
 ###Backlog de histórias de usuário: 
