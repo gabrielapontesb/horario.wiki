@@ -1,10 +1,10 @@
-## Propósito:
+### Propósito:
 O propósito do processo Gerência de Projetos é estabelecer e manter planos que
 definem as atividades, recursos e responsabilidades do projeto, bem como prover
 informações sobre o andamento do projeto que permitam a realização de correções
 quando houver desvios significativos no desempenho do projeto.
 
-##Resultados esperados:
+###Resultados esperados:
 
 * **GPR 1.** O escopo do trabalho para o projeto é definido;
 * **GPR 2.** As tarefas e os produtos de trabalho do projeto são dimensionados
@@ -49,13 +49,13 @@ estabelecidos e tratados com as partes interessadas;
 repetição dos problemas identificados são estabelecidas,
 implementadas e acompanhadas até a sua conclusão;
 
-## Documentos
-###Project Model Canvas
+### Documentos
+####Project Model Canvas
 ![](https://github.com/gabrielapontesb/horario/blob/master/Documents/Canvas%20Hor%C3%A1rio%20escolar.png)
 O Canvas é uma ferramenta prática que vai te permitir enxergar todos os aspectos fundamentais de um modelo de negócios em apenas uma folha.
-###Cronograma macro de sprints:
+####Cronograma macro de sprints:
  datas dos sprints.
-###Backlog de histórias de usuário: 
+####Backlog de histórias de usuário: 
 lista de histórias de usuário categorizadas e priorizadas.
-###Burn down dos sprints: 
+####Burn down dos sprints: 
 acompanhamento dos sprints.
