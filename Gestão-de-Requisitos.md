@@ -1,4 +1,9 @@
+### Propósito
+
 O propósito do processo Gestão de Requisitos, como o nome informa, é gerenciar os requisitos do produto e dos componentes do produto do projeto, além identificar inconsistências entre os requisitos, os planos do projeto e os produtos de trabalho do projeto. 
+
+### Resultados esperados
+
 Esse tópico encontra-se no nível G do padrão MPS.BR, parcialmente gerenciado, possuindo os seguintes resultados esperados:
 * **GRE 1.** O entendimento dos requisitos é obtido junto aos fornecedores
 de requisitos;
