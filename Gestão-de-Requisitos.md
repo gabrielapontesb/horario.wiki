@@ -29,28 +29,31 @@ Além de demandar tempo e esforço, como dito acima, a necessidade do projeto ta
 
 ### 2. Especificação dos requisitos e regras de negócio, utilizando histórias de usuário
 
+####Funcionais
 
-Classificação do requisito | Título
----------------------------|---------
-RF (Funcional) | Como um usuário, quero fazer login no site
-RF | Como um usuário, quero me cadastrar no site
-RF | Como um usuário, quero cadastrar, atualizar e remover professores
-RF | Como um usuário, quero cadastrar, atualizar e remover matérias
-RF | Como um usuário, quero cadastrar, atualizar e remover slots de tempo
-RF | Como um usuário, quero cadastrar, atualizar e remover restrições
-RF | Como um usuário, quero cadastrar, atualizar e remover salas
-RF | Como um usuário, quero cadastrar, atualizar e remover laboratórios
-RF | Como um usuário, quero que todas as restrições sejam atendidas
-RF | Como um usuário, quero que a grade não dê conflitos
-RF | Como um usuário, quero iniciar uma aplicação na última edição
-RNF (Não-funcional) | Como um usuário, quero que seja um sistema web para não ocupar espaço em disco
-RNF | Como um usuário, quero que o site não trave
-RNF | Como um usuário, quero que o site seja seguro
-RNF | Como um usuário, quero uma interface simples e amigável
-RN (Regra de negócio) | O sitema é gratuito
-RN | O sistema deve funcionar 24h
-RN | O suporte deverá ser feito pelo telefone ou por email
-RN | Um usuário pode montar quantas grades de horário quiser
+Como um usuário, quero fazer login no site
+Como um usuário, quero me cadastrar no site
+Como um usuário, quero cadastrar, atualizar e remover professores
+Como um usuário, quero cadastrar, atualizar e remover matérias
+Como um usuário, quero cadastrar, atualizar e remover slots de tempo
+Como um usuário, quero cadastrar, atualizar e remover restrições
+Como um usuário, quero cadastrar, atualizar e remover salas
+Como um usuário, quero cadastrar, atualizar e remover laboratórios
+Como um usuário, quero que todas as restrições sejam atendidas
+Como um usuário, quero que a grade não dê conflitos
+Como um usuário, quero iniciar uma aplicação na última edição
+
+####Não-Funcionais
+Como um usuário, quero que seja um sistema web para não ocupar espaço em disco
+Como um usuário, quero que o site não trave
+Como um usuário, quero que o site seja seguro
+Como um usuário, quero uma interface simples e amigável
+
+####Regras de negócio
+O sitema é gratuito
+O sistema deve funcionar 24h
+O suporte deverá ser feito pelo telefone ou por email
+Um usuário pode montar quantas grades de horário quiser
 
 
 ### 3. Diagramas para exemplificar o domínio
