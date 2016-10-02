@@ -51,11 +51,14 @@ implementadas e acompanhadas até a sua conclusão;
 
 ### Documentos
 ####Project Model Canvas
+Tem o objetivo de auxiliar o planejamento do projeto.
 ![](https://github.com/gabrielapontesb/horario/blob/master/Documents/Canvas%20Hor%C3%A1rio%20escolar.png)
-O Canvas é uma ferramenta prática que vai te permitir enxergar todos os aspectos fundamentais de um modelo de negócios em apenas uma folha.
+O PMC foi desenvolvidos com a colaboração de toda a equipe do projeto. Essa etapa foi importante, pois os envolvidos tiveram como visualizar o era o projeto e puderam dar ideias para a construção dele. Além disso foi possivel visualizar se o projeto é viável.  
+
+
 ####Cronograma macro de sprints:
  datas dos sprints.
-####Backlog de histórias de usuário: 
+####Backlog de histórias de usuário
 lista de histórias de usuário categorizadas e priorizadas.
 ####Burn down dos sprints: 
 acompanhamento dos sprints.
