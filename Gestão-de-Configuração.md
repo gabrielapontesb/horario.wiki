@@ -59,6 +59,7 @@ características:
 * É armazenado em um Repositório de Itens de Configuração
 * Pode ser alterado somente através de procedimentos formais de controle de mudança
 
+**fazer ilustração do baseline**
 
 ###Metodologia
 Descrever metodologias e políticas que serão usadas para realizar a gestão de configuração como, por exemplo, gitflow, rastreabilidade de requisitos e mudanças. É necessário descrever em detalhes os procedimentos.
