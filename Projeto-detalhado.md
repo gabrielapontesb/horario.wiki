@@ -5,7 +5,7 @@ Para este projeto, selecionamos três papéis principais, que acreditamos serem 
 São eles, o papel do coordenador de curso, que precisa gerar o quadro de horários dos semestres, o papel do professor, que precisa de alocações adequadas à seus horários, e o aluno, que gosta de se planejar antes do período de matrícula para, quem sabe, discutir eventuais mudanças. 
 
 Vamos às personas:
-![Personas](horario/Documents/Personas - Histórias de usuário.pdf)
+![Personas](horario/Documents/Personas.png)
 
 ##Definição da arquitetura de software (e.g., arquitetura de camadas): 
 justificar a decisão
