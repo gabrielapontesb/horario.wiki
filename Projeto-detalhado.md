@@ -8,7 +8,13 @@ Vamos às personas:
 ![Personas](https://github.com/gabrielapontesb/horario/blob/a4a61b386a0220c4e777e2415c4a007a456a7ee6/Documents/Personas.png)
 
 ##Definição da arquitetura de software (e.g., arquitetura de camadas): 
-justificar a decisão
+
+Para este projeto será utilizado o padrão arquitetural MVC (Model-View-Controller) por ser um sistema de interface interativa, ou seja, dominado por interações com agentes externos, os usuários. Como os agentes externos são independentes do sistema, este não pode controlá-los, ainda que possa solicitar respostas deles. Para sistemas desta natureza, recomenda-se isolar as classes de interface das classes de aplicação. Temos então, a primeira divisão em camadas, que é a camada de interface com usuário. 
+
+Além disso, temos o fato deste ser um sistema baseado em regras, que vai atuar provendo uma escala de alocações que será restringida pelas limitações de professores e salas de aula, tendo que contornar estes obstáculos. Sendo assim, é necessário prover uma base de conhecimento de regras a serem atendidas, diretamente relacionada com o domínio do problema. Aqui temos a camada de modelo, que além de guardar as informações gerais de cadastro, precisa armazenar as restrições definidas.
+
+E por fim, temos a camada de controle, que será responsável por gerenciar o acesso à base de dados e fornecer as informações ao usuário na interface. 
+
 ##Descrição da tecnologia utilizada: 
 O sistema Grade Escolar será de uso gratuito, sendo assim, apenas ferramentas gratuitas foram escolhidas para utilização durante o desenvolvimento.
 
