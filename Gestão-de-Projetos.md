@@ -54,7 +54,7 @@ implementadas e acompanhadas até a sua conclusão;
 Tem o objetivo de auxiliar o planejamento do projeto.
 ![](https://github.com/gabrielapontesb/horario/blob/master/Documents/Canvas.png)
 O PMC foi desenvolvidos com a colaboração de toda a equipe do projeto. Essa etapa foi importante, pois os envolvidos tiveram como visualizar o era o projeto e puderam dar ideias para a construção dele. Além disso foi possível visualizar se o projeto é viável. Com isso construímos o escopo do projeto. 
-Itens cumpridos da MPS.BR: GPR 1,GPR 4,GPR 5,GPR 10.
+Itens cumpridos da MPS.BR: GPR 1, GPR 4, GPR 5, GPR 10.
 
 ####Cronograma macro de sprints, Backlog de histórias de usuário, Burn down dos sprints: 
 Para a gestão e o planejamento do projeto será utilizado a metodologia ágil, Scrum. No Scrum, os projetos são separados em ciclos chamados de Sprins. As funcionalidades a serem implementadas em um projeto são mantidas em uma lista chamada de Product Backlog. No início de cada Sprint será feita uma reunia de planejamento Sprint Planning Meeting. Nessa reunião o Product Owner prioriza os itens do Product Backlog e a equipe seleciona as atividades que ela será capaz de implementar durante o Sprint que se inicia.
@@ -69,7 +69,7 @@ No Taiga dividimos o projeto em 5 Sprints cada uma possui aproximadamente 30 pon
  
 A gerencia das tarefas também é feita pelo taiga, nele é possível delegar as tarefas para os integrantes do projeto. Quando o integrante Conecta no taiga é possível visualizar as tarefas que foram delegada para ele e mudar seu status de acordo com o desenvolvimento delas.Com a utilização dessa ferramenta é possível acompanhar o andamento do projeto
 
-Itens cumpridos da MPS.BR: GPR 2, GPR 3, GPR 6, GPR9, GPR 10, GPR 11,GPR 13, GPR 14, GPR 15.
+Itens cumpridos da MPS.BR: GPR 2, GPR 3, GPR 6, GPR9, GPR 10, GPR 11, GPR 13, GPR 14, GPR 15.
 
 ###Documento de risco do projeto
 
@@ -82,6 +82,14 @@ Item cumprido da MPS.BR: GPR 7
 
 Um diretório de pastas foi desenvolvido na rede da empresa como objetivo de armazenar os documentos e templetes que os funcionário precisam consultar. Só terá acesso a determinadas pastas as pessoa autorizadas pelo Gerente Geral da empresa.
 Item cumprido da MPS.BR: GPR 8
+
+### Reunião de comprometimento
+
+[Documento](https://github.com/gabrielapontesb/horario/blob/master/Documents/Ata%20de%20reuni%C3%A3o%20de%20comprometimento.xlsx)
+A empresa realizar uma reunião de início de projeto (kick off) que é utilizada para resolver os conflitos, obter o comprometimento tanto dos participantes internos do projeto quanto externos e revisar o planejamento.
+Item cumprido da MPS.BR: GPR 12
+
+Essa reunião tem o objetivo de compromissos dos interessados relevantes, é importante revisar o planejamento com eles e conciliar as diferenças existentes entre os recursos estimados e disponíveis. Negociações devem ser realizadas quando existirem conflitos entre as diversas variáveis do projeto, como requisitos, custos e prazos.
 
 ### Documento de Reunião de Encerramento do Projeto
 
