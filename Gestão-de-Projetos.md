@@ -86,6 +86,7 @@ Item cumprido da MPS.BR: GPR 8
 ### Reunião de comprometimento
 
 [Documento](https://github.com/gabrielapontesb/horario/blob/master/Documents/Ata%20de%20reuni%C3%A3o%20de%20comprometimento.xlsx)
+
 A empresa realizar uma reunião de início de projeto (kick off) que é utilizada para resolver os conflitos, obter o comprometimento tanto dos participantes internos do projeto quanto externos e revisar o planejamento.
 Item cumprido da MPS.BR: GPR 12
 
