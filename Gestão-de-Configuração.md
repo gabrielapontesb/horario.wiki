@@ -14,7 +14,7 @@ Esse tópico encontra-se no nível F do padrão MPS.BR, gerenciado, possuindo os
 * **GCO 6.** O armazenamento, o manuseio e a liberação de itens de configuração e baselines são controlados;
 * **GCO 7.** Auditorias de configuração são realizadas objetivamente para assegurar que as baselines e os itens de configuração estejam íntegros, completos e consistentes. 
 
-###Itens de configuração (IC) (GCO 1 e GCO 2)
+###Itens de configuração - IC (GCO 1 e GCO 2)
 
 É qualquer componente que necessita ser configurado com o objetivo de se entregar um serviço de TI.
 
@@ -34,6 +34,17 @@ ID | Descrição |
 12| Relatórios de problemas de software
 13| Ferramentas de produção de software (IDEs, compiladoresadores)
  
+
+###Baseline
+
+Uma Linha de Referência (baseline) é um conceito de Gerenciamento de Configuração de Software que ajuda a controlar as mudanças sem impedir seriamente as mudanças justificáveis.
+Um item de configuração de software passou por um baseline possui as seguintes
+características:
+* Foi revisto formalmente e teve o acordo das partes
+* Serve como base para trabalho futuro
+* É armazenado em um Repositório de Itens de Configuração
+* Pode ser alterado somente através de procedimentos formais de controle de mudança
+
 
 ###Metodologia
 Descrever metodologias e políticas que serão usadas para realizar a gestão de configuração como, por exemplo, gitflow, rastreabilidade de requisitos e mudanças. É necessário descrever em detalhes os procedimentos.
