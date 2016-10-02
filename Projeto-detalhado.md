@@ -15,6 +15,10 @@ Além disso, temos o fato deste ser um sistema baseado em regras, que vai atuar 
 
 E por fim, temos a camada de controle, que será responsável por gerenciar o acesso à base de dados e fornecer as informações ao usuário na interface. 
 
+A arquitetura a ser seguida no software é a seguinte:
+
+![arquitetura](https://github.com/gabrielapontesb/horario/blob/master/Documents/arquitetura.png)
+
 ##Descrição da tecnologia utilizada: 
 O sistema Grade Escolar será de uso gratuito, sendo assim, apenas ferramentas gratuitas foram escolhidas para utilização durante o desenvolvimento.
 
