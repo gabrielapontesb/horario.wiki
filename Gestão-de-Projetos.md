@@ -1,3 +1,4 @@
+# 
 ### Propósito:
 O propósito do processo Gerência de Projetos é estabelecer e manter planos que
 definem as atividades, recursos e responsabilidades do projeto, bem como prover
@@ -100,8 +101,4 @@ Essa reunião tem o objetivo de compromissos dos interessados relevantes, é imp
 Nessa atividade o gerente de projetos registra os problemas considerados significativos no projeto. Nesse registro o Gerente de Projetos registra o problema ocorrido, e o que foi efetivamente feito para resolver o problema. Isso serve como histórico para próximos projetos
 
 Item cumprido da MPS.BR: GPR 16
-
-
-
-
 
