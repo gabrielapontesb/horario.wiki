@@ -17,6 +17,8 @@ E por fim, temos a camada de controle, que será responsável por gerenciar o ac
 
 A arquitetura a ser seguida no software é a seguinte:
 
+![arquitetura](https://github.com/gabrielapontesb/horario/blob/master/Documents/arquitetura-software.png)
+
 ##Descrição da tecnologia utilizada: 
 O sistema Grade Escolar será de uso gratuito, sendo assim, apenas ferramentas gratuitas foram escolhidas para utilização durante o desenvolvimento.
 
