@@ -7,6 +7,8 @@ quando houver desvios significativos no desempenho do projeto.
 
 ###Resultados esperados:
 
+Esse tópico encontra-se no nível G do padrão MPS.BR, parcialmente gerenciado, possuindo os seguintes resultados esperados:
+
 * **GPR 1.** O escopo do trabalho para o projeto é definido;
 * **GPR 2.** As tarefas e os produtos de trabalho do projeto são dimensionados
 utilizando métodos apropriados;
