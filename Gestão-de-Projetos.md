@@ -77,11 +77,13 @@ Itens cumpridos da MPS.BR: GPR 2, GPR 3, GPR 6, GPR9, GPR 10, GPR 11, GPR 13, GP
 [Documento](https://github.com/gabrielapontesb/horario/blob/master/Documents/Documento%20Risco%20do%20projeto.xlsx)
 
 A planilha de riscos é utilizada para identificar, monitorar e atualizar os riscos do projeto. A planilha é monitorada e atualizada.
+
 Item cumprido da MPS.BR: GPR 7
 
 ### Diretório de pastas
 
 Um diretório de pastas foi desenvolvido na rede da empresa como objetivo de armazenar os documentos e templetes que os funcionário precisam consultar. Só terá acesso a determinadas pastas as pessoa autorizadas pelo Gerente Geral da empresa.
+
 Item cumprido da MPS.BR: GPR 8
 
 ### Reunião de comprometimento
@@ -89,9 +91,9 @@ Item cumprido da MPS.BR: GPR 8
 [Documento](https://github.com/gabrielapontesb/horario/blob/master/Documents/Ata%20de%20reuni%C3%A3o%20de%20comprometimento.xlsx)
 
 A empresa realizar uma reunião de início de projeto (kick off) que é utilizada para resolver os conflitos, obter o comprometimento tanto dos participantes internos do projeto quanto externos e revisar o planejamento.
+
 Item cumprido da MPS.BR: GPR 12
 
-Essa reunião tem o objetivo de compromissos dos interessados relevantes, é importante revisar o planejamento com eles e conciliar as diferenças existentes entre os recursos estimados e disponíveis. Negociações devem ser realizadas quando existirem conflitos entre as diversas variáveis do projeto, como requisitos, custos e prazos.
 
 ### Documento de Reunião de Encerramento do Projeto
 
