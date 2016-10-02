@@ -55,12 +55,17 @@ Tem o objetivo de auxiliar o planejamento do projeto.
 ![](https://github.com/gabrielapontesb/horario/blob/master/Documents/Canvas%20Hor%C3%A1rio%20escolar.png)
 O PMC foi desenvolvidos com a colaboração de toda a equipe do projeto. Essa etapa foi importante, pois os envolvidos tiveram como visualizar o era o projeto e puderam dar ideias para a construção dele. Além disso foi possível visualizar se o projeto é viável. Com isso construímos o escopo do projeto pedido GPR1
 
-####Cronograma macro de sprints,Backlog de histórias de usuário,Burn down dos sprints: 
+####Cronograma macro de sprints, Backlog de histórias de usuário, Burn down dos sprints: 
 Para a gestão e o planejamento do projeto será utilizado a metodologia ágil, Scrum. No Scrum, os projetos são separados em ciclos chamados de Sprins. As funcionalidades a serem implementadas em um projeto são mantidas em uma lista chamada de Product Backlog. No início de cada Sprint será feita uma reunia de planejamento Sprint Planning Meeting. Nessa reunião o Product Owner prioriza os itens do Product Backlog e a equipe seleciona as atividades que ela será capaz de implementar durante o Sprint que se inicia.
 O Sprint terá duração de uma semana e meia e a cada dia será realizada uma reunião com toda a equipe chamada de Daily Scrum, nessa reunião cada funcionário responderá à três perguntas:
- * O que você fez ontem?
+ *O que você fez ontem?
  *O que você fará hoje?
  *Há algum impedimento no seu caminho?
 Ao responder a estas questões, todos conseguem visualizar de uma maneira geral como está progredindo o trabalho do Sprint em direção à meta. Para gerenciar o Product Backlog usaremos Taiga.io [Projeto no Taiga](https://tree.taiga.io/project/gabrielapontesb-grade-de-horario/backlog)
+
+No Taiga dividimos o projeto em 5 Sprints cada uma possui aproximadamente 30 pontos e duração é de 15 dias, as história de usuário estão divididas nos sprints. Cada história de usuário é dividida em tarefas, com a execução das tarefas a história do usuário é concluída.
+O gerencia das tarefas também é feita pelo taiga, nele é possível delegar as tarefas para os integrantes do projeto. Quando o integrante entra no taiga é possível visualizar suas tarefas e mudar seu status de acordo com o desenvolvimento dela.Com essa ferramenta podemos acompanha o andamento do projeto.
+Itens cumpridos da mps.br: GPR 2
+
 
 
