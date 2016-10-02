@@ -55,6 +55,8 @@ implementadas e acompanhadas até a sua conclusão;
 Tem o objetivo de auxiliar o planejamento do projeto.
 ![](https://github.com/gabrielapontesb/horario/blob/master/Documents/Canvas.png)
 O PMC foi desenvolvidos com a colaboração de toda a equipe do projeto. Essa etapa foi importante, pois os envolvidos tiveram como visualizar o era o projeto e puderam dar ideias para a construção dele. Além disso foi possível visualizar se o projeto é viável. Com isso construímos o escopo do projeto. 
+O que foi identificado no cavas é formalizado no Termo de abertura do projeto, para que os clientes fiquem ciente do que foi combinado para o projeto. [Temo de abertura](https://github.com/gabrielapontesb/horario/blob/master/Documents/TermodeAbertura.pdf)
+
 Itens cumpridos da MPS.BR: GPR 1, GPR 4, GPR 5, GPR 10.
 
 ####Cronograma macro de sprints, Backlog de histórias de usuário, Burn down dos sprints: 
