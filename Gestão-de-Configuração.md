@@ -1,4 +1,22 @@
-##Metodologia
+###Propósito
+
+O propósito do processo Gerência de Configuração é estabelecer e manter a integridade de todos os produtos de trabalho de um processo ou projeto e disponibilizá-los a todos os envolvidos. 
+
+###Resultados esperados
+
+Esse tópico encontra-se no nível F do padrão MPS.BR, gerenciado, possuindo os seguintes resultados esperados:
+
+* **GCO 1.** Um Sistema de Gerência de Configuração é estabelecido e mantido;
+* **GCO 2.** Os itens de configuração são identificados com base em critérios estabelecidos;
+* **GCO 3.** Os itens de configuração sujeitos a um controle formal são colocados sob baseline;
+* **GCO 4.** A situação dos itens de configuração e das baselines é registrada ao longo do tempo e disponibilizada;
+* **GCO 5.** Modificações em itens de configuração são controladas;
+* **GCO 6.** O armazenamento, o manuseio e a liberação de itens de configuração e baselines são controlados;
+* **GCO 7.** Auditorias de configuração são realizadas objetivamente para assegurar que as baselines e os itens de configuração estejam íntegros, completos e consistentes. 
+
+###Metodologia
 Descrever metodologias e políticas que serão usadas para realizar a gestão de configuração como, por exemplo, gitflow, rastreabilidade de requisitos e mudanças. É necessário descrever em detalhes os procedimentos.
-##Arquitetura
+
+
+###Arquitetura
 Descrever ferramentas e a integração dessas para a arquitetura. 
