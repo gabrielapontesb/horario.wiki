@@ -35,7 +35,7 @@ ID | Descrição |
 13| Ferramentas de produção de software (IDEs, compiladoresadores)
  
 
-###Baseline
+###Baseline (GCO 3)
 
 Uma Linha de Referência (baseline) é um conceito de Gerenciamento de Configuração de Software que ajuda a controlar as mudanças sem impedir seriamente as mudanças justificáveis.
 Um item de configuração de software passou por um baseline possui as seguintes
