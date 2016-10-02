@@ -63,6 +63,7 @@ Além de demandar tempo e esforço, como dito acima, a necessidade do projeto ta
 
 
 #### Diagrama de casos de uso
+![](https://github.com/gabrielapontesb/horario/blob/master/Documents/casodeuso.jpg)
 
 ### 4. Rastreabilidade de requisitos (GRE 3)
 
