@@ -14,12 +14,25 @@ Esse tópico encontra-se no nível F do padrão MPS.BR, gerenciado, possuindo os
 * **GCO 6.** O armazenamento, o manuseio e a liberação de itens de configuração e baselines são controlados;
 * **GCO 7.** Auditorias de configuração são realizadas objetivamente para assegurar que as baselines e os itens de configuração estejam íntegros, completos e consistentes. 
 
-###Itens de configuração (IC)
+###Itens de configuração (IC) (GCO 1 e GCO 2)
 
 É qualquer componente que necessita ser configurado com o objetivo de se entregar um serviço de TI.
 
 ID | Descrição |
----|-----------|
+---|------------
+1 | Especificação do Sistema
+2 | Especificação de Requisitos do Software
+3 | Especificação do Projeto
+4 | Descrição do Projeto de Interface
+5 | Descrição dos Objetos 
+6 | Funções e procedimentos
+7 | Casos de Testes e Resultados Registrados
+8 | Manuais Operacionais e de Instalação
+9 | Descrição do Banco de Dados
+10| Manual do Usuário
+11| Documentos de Mundança e Manutenção
+12| Relatórios de problemas de software
+13| Ferramentas de produção de software (IDEs, compiladoresadores)
  
 
 ###Metodologia
