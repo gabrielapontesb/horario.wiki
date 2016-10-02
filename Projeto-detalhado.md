@@ -12,8 +12,8 @@ justificar a decisão
 ##Descrição da tecnologia utilizada: 
 O sistema Grade Escolar será de uso gratuito, sendo assim, apenas ferramentas gratuitas foram escolhidas para utilização durante o desenvolvimento.
 
-|         Tecnologia          |            Tipo            |         Justificativa        |
-| :-------------------------: |:--------------------------:| :----------------------------|
+|         Tecnologia          |               Tipo                |         Justificativa        |
+| :-------------------------: |:---------------------------------:| :----------------------------|
 | Java      | Linguagem de Programação | É uma linguagem de maior domínio do grupo e será objeto de estudo em outra disciplina |
 | JSF | Framework de aplicação web | Ferramenta para construção de interfaces com usuário baseadas em componentes para aplicações web |
 | PostgreSQL      | Banco de dados relacional   |  O trabalho requer utilização de armazenamento robusto de dados.                                    PostgreSQL, é uma ferramenta que já temos conhecimento e fácil de trabalhar com java |
