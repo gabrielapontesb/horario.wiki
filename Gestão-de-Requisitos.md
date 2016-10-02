@@ -104,13 +104,15 @@ ID | Classificação | Requisito | Prioridade | Status
 
 
 ### 5. Revisões em planos e produtos de trabalho do projeto (GRE 4)
+Descrição | Periodicidade | Responsável | Prioridade 
+----------|---------------|-------------|------------
 
 
 ### 6. Mudanças nos requisitos (GRE 5)
 
 ####Controle de modificações
 ID | Requisito | Modificação | Prioridade | Solicitante | Status | Data 
----|-----------|-------------|------------|-------------|--------|---------------------
+---|-----------|-------------|------------|-------------|--------|-------
 11 | Como um usuário, quero iniciar uma aplicação na última edição | Inclusão de um novo requisito| alta | Gabriela | em andamento | 30/09/16
 14 | Como um usuário, quero uma interface simples, amigável e leve | Inclusão do requisito leve | média | Michelle | esperando aprovação | 01/10/16
 17 | O suporte deverá ser feito pelo telefone ou email | Inclusão do requisito suporte por email | baixa | Mateus | aprovado | 01/10/16
