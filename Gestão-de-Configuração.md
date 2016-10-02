@@ -14,6 +14,14 @@ Esse tópico encontra-se no nível F do padrão MPS.BR, gerenciado, possuindo os
 * **GCO 6.** O armazenamento, o manuseio e a liberação de itens de configuração e baselines são controlados;
 * **GCO 7.** Auditorias de configuração são realizadas objetivamente para assegurar que as baselines e os itens de configuração estejam íntegros, completos e consistentes. 
 
+###Itens de configuração (IC)
+
+É qualquer componente que necessita ser configurado com o objetivo de se entregar um serviço de TI.
+
+ID | Descrição |
+---|-----------|
+ 
+
 ###Metodologia
 Descrever metodologias e políticas que serão usadas para realizar a gestão de configuração como, por exemplo, gitflow, rastreabilidade de requisitos e mudanças. É necessário descrever em detalhes os procedimentos.
 
