@@ -9,8 +9,19 @@ Vamos às personas:
 
 ##Definição da arquitetura de software (e.g., arquitetura de camadas): 
 justificar a decisão
-##Descrição da tecnologia utiliza: 
-Linguagem, frameworks, servidores de aplicação, banco de dados, etc;
+##Descrição da tecnologia utilizada: 
+O sistema Grade Escolar será de uso gratuito, sendo assim, apenas ferramentas gratuitas foram escolhidas para utilização durante o desenvolvimento.
+
+| Tecnologia        | Tipo          | Justificativa |
+| :---------------: |:-------------:| :-------------|
+| Java      | Linguagem de Programação | É uma linguagem de maior domínio do grupo e será objeto de estudo em outra disciplina |
+| PostgreSQL      | Banco de dados relacional   |  O trabalho requer utilização de armazenamento robusto de dados.                                    PostgreSQL, é uma ferramenta que já temos conhecimento e fácil de trabalhar com java |
+| PgAdmin 3 | SGBD | Sistema de gerencimento de banco de dados, para tornar mais visual e simples o gerenciamento do banco de dados |
+| Hibernate | Framework ORM | Ferramenta para gerenciar o acesso ao banco pelo sistema, tornando as chamadas e operações mais objetivas |
+| Drools | Framework para gerenciar regras de negócio | Como este sistema deverá atender às restrições de horário de professores e instituições, o framework Drools será utilizado para facilitar o atendimento à estas regras |
+| OptaPlanner | Framework para satisfazer restrições | Utilizado em conjunto com o Drools, essa ferramenta auxilia no planejamento de recursos do negócio, para atender às escalas de trabalho e reserva de salas |
+| Apache Tomcat 9 |Servidor de aplicação|Como este será um sistema web, é necessário a utilização de um servidor de aplicação. Sendo assim, optamos por utilizar o Apache Tomcat, que é um servidor leve e de fácil gerenciamento|
+
 ##Telas do sistema: 
 explicações detalhadas do seu funcionamento e relação com as funcionalidades.
 ##Descrição dos padrões de projeto utilizados: 
