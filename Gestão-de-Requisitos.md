@@ -106,6 +106,11 @@ ID | Classificação | Requisito | Prioridade | Status
 ### 5. Revisões em planos e produtos de trabalho do projeto (GRE 4)
 Descrição | Periodicidade | Responsável | Prioridade 
 ----------|---------------|-------------|------------
+Verificar alteração de requisitos | Semanal   | Michelle | Alta
+Verificar alteração nos diagramas | Semanal   | Gabriela | Média
+Verificar alteração de prazos     | Semanal   | Mateus   | Alta
+Manutenção dos documentos         | Quinzenal | Mateus   | Baixa
+Revisão das tarefas diárias       | Diária    | Michelle | Alta
 
 
 ### 6. Mudanças nos requisitos (GRE 5)
