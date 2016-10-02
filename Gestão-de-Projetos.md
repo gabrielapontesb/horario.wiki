@@ -52,7 +52,7 @@ implementadas e acompanhadas até a sua conclusão;
 ### Documentos
 ####Project Model Canvas
 Tem o objetivo de auxiliar o planejamento do projeto.
-![](https://github.com/gabrielapontesb/horario/blob/master/Documents/Canvas%20Hor%C3%A1rio%20escolar.png)
+![](https://github.com/gabrielapontesb/horario/blob/master/Documents/Canvas.png)
 O PMC foi desenvolvidos com a colaboração de toda a equipe do projeto. Essa etapa foi importante, pois os envolvidos tiveram como visualizar o era o projeto e puderam dar ideias para a construção dele. Além disso foi possível visualizar se o projeto é viável. Com isso construímos o escopo do projeto. 
 Itens cumpridos da MPS.BR: GPR 1,GPR 4,GPR 5,GPR 10.
 
@@ -73,7 +73,7 @@ Itens cumpridos da MPS.BR: GPR 2, GPR 3, GPR 6, GPR9, GPR 10, GPR 11,GPR 13, GPR
 
 ###Documento de risco do projeto
 
-Link para o documento
+[Documento](https://github.com/gabrielapontesb/horario/blob/master/Documents/Documento%20Risco%20do%20projeto.xlsx)
 A planilha de riscos é utilizada para identificar, monitorar e atualizar os riscos do projeto. A planilha é monitorada e atualizada.
 Item cumprido da MPS.BR: GPR 7
 
@@ -84,7 +84,7 @@ Item cumprido da MPS.BR: GPR 8
 
 ### Documento de Reunião de Encerramento do Projeto
 
-Link do documento
+[Documento](https://github.com/gabrielapontesb/horario/blob/master/Documents/Reuni%C3%A3o%20de%20Encerramento%20do%20Projeto.xlsx)
 Nessa atividade o gerente de projetos registra os problemas considerados significativos no projeto. Nesse registro o Gerente de Projetos registra o problema ocorrido, e o que foi efetivamente feito para resolver o problema. Isso serve como histórico para próximos projetos
 
 Item cumprido da MPS.BR: GPR 16
