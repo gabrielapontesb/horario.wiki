@@ -70,5 +70,7 @@ E assim, obter uma prévia do seu horário para aquele semestre:
 
 ![Aluno horario](https://github.com/gabrielapontesb/horario/blob/master/Telas/Land%20Page%20Aluno%20(Quadro%20de%20Hor%C3%A1rios).png)
 
+Este seção apresentou algumas das telas do sistema, mostrando as funcionalidades mais diversas e abstraindo muitas telas de cadastro.
+
 ##Descrição dos padrões de projeto utilizados: 
  justificativa da utilização do padrão e não utilização;
