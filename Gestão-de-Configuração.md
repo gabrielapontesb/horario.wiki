@@ -14,7 +14,11 @@ Esse tópico encontra-se no nível F do padrão MPS.BR, gerenciado, possuindo os
 * **GCO 6.** O armazenamento, o manuseio e a liberação de itens de configuração e baselines são controlados;
 * **GCO 7.** Auditorias de configuração são realizadas objetivamente para assegurar que as baselines e os itens de configuração estejam íntegros, completos e consistentes. 
 
-###Itens de configuração - IC (GCO 1 e GCO 2)
+
+###Sistema de Gestão de configuração (GCO 1)
+O próprio Git foi escolhido como o sistema de gestão de configuração. É um sistema de controle de versões distribuído, Open Source e inicialmente desenvolvido para manter o Kernel do Linux.
+
+###Itens de configuração - IC (GCO 2)
 
 É qualquer componente que necessita ser configurado com o objetivo de se entregar um serviço de TI.
 
