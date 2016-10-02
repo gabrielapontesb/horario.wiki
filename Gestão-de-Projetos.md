@@ -53,58 +53,48 @@ repetição dos problemas identificados são estabelecidas,
 implementadas e acompanhadas até a sua conclusão;
 
 ### Documentos
-####Project Model Canvas
+####Project Model Canvas (GPR 1, GPR4, GPR 5, GPR 10)
 Tem o objetivo de auxiliar o planejamento do projeto.
 ![](https://github.com/gabrielapontesb/horario/blob/master/Documents/Canvas.png)
-O PMC foi desenvolvidos com a colaboração de toda a equipe do projeto. Essa etapa foi importante, pois os envolvidos tiveram como visualizar o era o projeto e puderam dar ideias para a construção dele. Além disso foi possível visualizar se o projeto é viável. Com isso construímos o escopo do projeto. 
-O que foi identificado no cavas é formalizado no Termo de abertura do projeto, para que os clientes fiquem ciente do que foi combinado para o projeto. [Temo de abertura](https://github.com/gabrielapontesb/horario/blob/master/Documents/TermodeAbertura.pdf)
+O PMC foi desenvolvido com a colaboração de toda a equipe. Essa etapa foi importante, pois os envolvidos tiveram como visualizar o escopo do projeto e puderam dar ideias para a construção dele. Além disso, foi possível visualizar se o projeto é viável.
+O que foi identificado no Canvas é formalizado no [Termo de abertura](https://github.com/gabrielapontesb/horario/blob/master/Documents/TermodeAbertura.pdf) do projeto, para que os clientes fiquem cientes do que foi definido. 
 
-Itens cumpridos da MPS.BR: GPR 1, GPR 4, GPR 5, GPR 10.
 
-####Cronograma macro de sprints, Backlog de histórias de usuário, Burn down dos sprints: 
-Para a gestão e o planejamento do projeto será utilizado a metodologia ágil, Scrum. No Scrum, os projetos são separados em ciclos chamados de Sprins. As funcionalidades a serem implementadas em um projeto são mantidas em uma lista chamada de Product Backlog. No início de cada Sprint será feita uma reunia de planejamento Sprint Planning Meeting. Nessa reunião o Product Owner prioriza os itens do Product Backlog e a equipe seleciona as atividades que ela será capaz de implementar durante o Sprint que se inicia.
-O Sprint terá duração de uma semana e meia e a cada dia será realizada uma reunião com toda a equipe chamada de Daily Scrum, nessa reunião cada funcionário responderá à três perguntas:
+####Cronograma macro de sprints, Backlog de histórias de usuário e Burn down dos sprints (GPR 2, GPR 3, GPR 6, GPR9, GPR 10, GPR 11, GPR 13, GPR 14 e GPR 15)
+Para a gestão e o planejamento do projeto será utilizado a metodologia ágil Scrum. No Scrum, os projetos são separados em ciclos chamados de Sprints. As funcionalidades a serem implementadas em um projeto são mantidas em uma lista denominada Product Backlog. No início de cada Sprint será feita uma reunia de planejamento (Sprint Planning Meeting). Nessa reunião, o Product Owner prioriza os itens do Product Backlog e a equipe seleciona as atividades que será capaz de implementar durante o Sprint que se inicia.
+O Sprint terá duração de uma semana e meia e a cada dia será realizada uma reunião com toda a equipe chamada de Daily Scrum. Cada funcionário responderá três perguntas:
 * O que você fez ontem?
 * O que você fará hoje?
 * Há algum impedimento no seu caminho?
 
-Ao responder a estas questões, todos conseguem visualizar de uma maneira geral como está progredindo o trabalho do Sprint em direção à meta. Para gerenciar o Product Backlog usaremos Taiga.io [Projeto no Taiga](https://tree.taiga.io/project/gabrielapontesb-grade-de-horario/backlog).
+Ao responder a estas questões, todos conseguem visualizar de uma maneira geral como está progredindo o trabalho do Sprint em direção à meta. Para gerenciar o Product Backlog usaremos Taiga.io 
+[Projeto no Taiga](https://tree.taiga.io/project/gabrielapontesb-grade-de-horario/backlog).
 
-No Taiga dividimos o projeto em 5 Sprints cada uma possui aproximadamente 30 pontos e duração de 15 dias, o sprint é composto de história de usuário que serão desenvolvidas e entregues. Cada história de usuário é dividida em tarefas, para que a história ser concluída é necessário o desenvolvimento dessa tarefas.
+No Taiga o projeto foi dividido em 5 Sprints, cada um possuindo aproximadamente 30 pontos e duração de 15 dias. O sprint é composto de histórias de usuário que serão desenvolvidas e entregues. Cada história de usuário é dividida em tarefas. Para que a história seja finalizada, é necessário o desenvolvimento dessas tarefas.
  
-A gerencia das tarefas também é feita pelo taiga, nele é possível delegar as tarefas para os integrantes do projeto. Quando o integrante Conecta no taiga é possível visualizar as tarefas que foram delegada para ele e mudar seu status de acordo com o desenvolvimento delas.Com a utilização dessa ferramenta é possível acompanhar o andamento do projeto
+A gerência das tarefas também é feita pelo Taiga, onde é possível delegar as tarefas para os integrantes do projeto. Quando o integrante conecta no site, é possível visualizar suas tarefas e mudar seu status de acordo com o desenvolvimento das mesmas. Com a utilização dessa ferramenta, é possível acompanhar o andamento do projeto.
 
-Itens cumpridos da MPS.BR: GPR 2, GPR 3, GPR 6, GPR9, GPR 10, GPR 11, GPR 13, GPR 14, GPR 15.
 
-###Documento de risco do projeto
+###Documento de risco do projeto (GPR 7)
 
 [Documento](https://github.com/gabrielapontesb/horario/blob/master/Documents/Documento%20Risco%20do%20projeto.xlsx)
 
 A planilha de riscos é utilizada para identificar, monitorar e atualizar os riscos do projeto. A planilha é monitorada e atualizada.
 
-Item cumprido da MPS.BR: GPR 7
+### Diretório de pastas (GPR 8)
 
-### Diretório de pastas
+Um diretório de pastas foi desenvolvido na rede da empresa como objetivo de armazenar os documentos e templates que os funcionários precisam consultar. Só terão acesso à determinadas pastas pessoas autorizadas pelo Gerente Geral da empresa.
 
-Um diretório de pastas foi desenvolvido na rede da empresa como objetivo de armazenar os documentos e templetes que os funcionário precisam consultar. Só terá acesso a determinadas pastas as pessoa autorizadas pelo Gerente Geral da empresa.
-
-Item cumprido da MPS.BR: GPR 8
-
-### Reunião de comprometimento
+### Reunião de comprometimento (GPR 12)
 
 [Documento](https://github.com/gabrielapontesb/horario/blob/master/Documents/Ata%20de%20reuni%C3%A3o%20de%20comprometimento.xlsx)
 
-A empresa realizar uma reunião de início de projeto (kick off) que é utilizada para resolver os conflitos, obter o comprometimento tanto dos participantes internos do projeto quanto externos e revisar o planejamento.
-
-Item cumprido da MPS.BR: GPR 12
+A empresa realiza uma reunião de início de projeto (kick off) que é utilizada para resolver os conflitos, obter o comprometimento, tanto dos participantes internos, quanto externos, além de revisar o planejamento.
 
 
-### Documento de Reunião de Encerramento do Projeto
+### Documento de Reunião de Encerramento do Projeto (GPR 16)
 
 [Documento]
 (https://github.com/gabrielapontesb/horario/blob/master/Documents/Reuni%C3%A3o%20de%20Encerramento%20do%20Projeto.xlsx)
 
-Nessa atividade o gerente de projetos registra os problemas considerados significativos no projeto. Nesse registro o Gerente de Projetos registra o problema ocorrido, e o que foi efetivamente feito para resolver o problema. Isso serve como histórico para próximos projetos
-
-Item cumprido da MPS.BR: GPR 16
-
+Nesta atividade, o gerente de projetos registra os problemas considerados significativos no projeto. Ele registra o problema ocorrido e o que foi efetivamente feito para resolver o problema. Isso serve como histórico para próximos passos.
