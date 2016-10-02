@@ -18,11 +18,11 @@ Esse tópico encontra-se no nível F do padrão MPS.BR, gerenciado, possuindo os
 ###Sistema de Gestão de Configuração (GCO 1)
 Sob a perspectiva de desenvolvimento, a Gerência de Configuração de Software abrange três sistemas principais:
 
-* O sistema de controle de versões permite que os artefatos sob Gerência de Configuração evoluam de forma distribuída, concorrente e disciplinada, evitando perdas ou sobreposições durante o desenvolvimento e a manutenção do artefato. 
+* O **sistema de controle de versões** permite que os artefatos sob Gerência de Configuração evoluam de forma distribuída, concorrente e disciplinada, evitando perdas ou sobreposições durante o desenvolvimento e a manutenção do artefato. 
 
-* O sistema de controle de modificações armazena todas as informações geradas durante o andamento das solicitações de modificação e relata essas informações aos participantes interessados e autorizados.
+* O **sistema de controle de modificações** armazena todas as informações geradas durante o andamento das solicitações de modificação e relata essas informações aos participantes interessados e autorizados.
 
-* O sistema de gerenciamento de construção automatiza o processo de transformação dos diversos artefatos do software que compõem um projeto em um sistema executável propriamente dito. Este processo é nomeado construção do software que, por exemplo, testa e empacota a aplicação java como um arquivo jar. Este processo ocorre de forma aderente às normas, procedimentos, políticas e padrões definidos para o projeto. 
+* O **sistema de gerenciamento de construção** automatiza o processo de transformação dos diversos artefatos do software que compõem um projeto em um sistema executável propriamente dito. Este processo é nomeado construção do software que, por exemplo, testa e empacota a aplicação java como um arquivo jar. Este processo ocorre de forma aderente às normas, procedimentos, políticas e padrões definidos para o projeto. 
 
 Visto isso, concluímos que O Git permite que a equipe desenvolva o projeto de forma concorrente, evitando perdas, além de armazenar todas as modificações dos participantes. Por isso, ele foi escolhido e atende aos dois primeiros sistemas descritos acima: o de controle de versões e o de modificações. Para uma melhor gerência de configuração, aliado ao Git, foi escolhida a ferramenta Slack, sendo que toda modificação feita é automaticamente enviada a todos os membros da equipe.
 
