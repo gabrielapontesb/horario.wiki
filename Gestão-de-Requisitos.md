@@ -89,18 +89,18 @@ ID | Classificação | Requisito | Prioridade | Status
 
 ####Matriz de rastreabilidade entre requisitos funcionais e não-funcionais
 
-|        | RNF 1   | RNF 2   | RNF 3   | RNF 4   
+|        | RNF 1 Sistema web | **RNF 2** Site sem travar  | **RNF 3** Site seguro  | **RNF 4** Interface simples e amigável  
 |--------|---------|---------|---------|---------
-**RF 1**   |       |         | x       | x        
-**RF 2**   |       |         | x       | x
-**RF 3**   |       |    x     |         | x       
-**RF 4**   |       |    x     |         | x        
-**RF 5**   |       |    x     |         |x         
-**RF 6**   |       |    x     |         | x        
-**RF 7**   |       |   x      |         |  x       
-**RF 8**   |       |    x     |         |  x       
-**RF 9**   |       |         |         |        
-**RF 10**  |       |         |         |            
+**RF 1 Fazer login no site**  |       |         | x       | x        
+**RF 2 Cadastrar no site** |       |         | x       | x
+**RF 3 Cadastrar, atualizar e remover professores**  |       |    x     |         | x       
+**RF 4 Cadastrar, atualizar e remover matérias**  |       |    x     |         | x        
+**RF 5 Cadastrar, atualizar e remover slots de tempo**  |       |    x     |         |x         
+**RF 6 Cadastrar, atualizar e remover restrições**  |       |    x     |         | x        
+**RF 7 Cadastrar, atualizar e remover salas**  |       |   x      |         |  x       
+**RF 8 Cadastrar, atualizar e remover laboratórios**  |       |    x     |         |  x       
+**RF 9 Atender à todas as restrições**  |       |         |         |        
+**RF 10 Não permitir conflitos na grade** |       |         |         |            
 
 
 ### 5. Revisões em planos e produtos de trabalho do projeto (GRE 4)
