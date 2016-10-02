@@ -28,6 +28,47 @@ O sistema Grade Escolar será de uso gratuito, sendo assim, apenas ferramentas g
 | Taiga | Plataforma web para gerenciar backlog | Ferramenta web para gerenciamento de atividades a serem realizadas, divisão de tarefas entre os membros e acompanhamento por sprints |
 
 ##Telas do sistema: 
-explicações detalhadas do seu funcionamento e relação com as funcionalidades.
+Nesta seção serão apresentados os protótipos das telas do sistema, vamos a eles.
+![Home](https://github.com/gabrielapontesb/horario/blob/master/Telas/Home%20Page.png)
+
+Esta é a tela inicial, onde temos uma breve descrição do sistema e os botões para cadastrar ou fazer login, que irão redirecionar para as telas a seguir:
+
+Login
+
+![Login](https://github.com/gabrielapontesb/horario/blob/master/Telas/Tela%20Login.png)
+
+Cadastro
+
+![Cadastro](https://github.com/gabrielapontesb/horario/blob/master/Telas/Tela%20Cadastro.png)
+
+Após entrar no sistema, o usuário será redirecionado para o painel de acordo com seu tipo de conta.
+Por exemplo, para o coordenador, o painel será o seguinte:
+
+![Coord](https://github.com/gabrielapontesb/horario/blob/master/Telas/Land%20Page%20Coordenador.png)
+
+Aqui ele é responsável por cadastrar as disciplinas e professores, ex:
+
+![coord disc](https://github.com/gabrielapontesb/horario/blob/master/Telas/Land%20Page%20Coordenador%20(Cadastrando%20Disciplina).png)
+
+Bem como adicionar as restrições de cada professor, de maneira bem simples e prática:
+
+![coord restricao](https://github.com/gabrielapontesb/horario/blob/master/Telas/Land%20Page%20Coordenador%20(Cadastrando%20restri%C3%A7%C3%B5es).png)
+
+Por fim, a funcionalidade principal, em que o coordenador gera a grade de horários:
+
+![coord grade](https://github.com/gabrielapontesb/horario/blob/master/Telas/Land%20Page%20Coordenador%20(Quadro%20de%20Hor%C3%A1rios).png)
+
+Caso o tipo de usuário seja um aluno, deverá ver a seguinte tela:
+
+![Land Page Aluno](https://github.com/gabrielapontesb/horario/blob/master/Telas/Land%20Page%20Aluno.png)
+
+Então, o aluno pode escolher as matérias em que gostaria de se matricular, da grade já gerada pelo coordenador:
+
+![Aluno Disciplina](https://github.com/gabrielapontesb/horario/blob/master/Telas/Land%20Page%20Aluno%20(Cadastrando%20Disciplina).png)
+
+E assim, obter uma prévia do seu horário para aquele semestre:
+
+![Aluno horario](https://github.com/gabrielapontesb/horario/blob/master/Telas/Land%20Page%20Aluno%20(Quadro%20de%20Hor%C3%A1rios).png)
+
 ##Descrição dos padrões de projeto utilizados: 
  justificativa da utilização do padrão e não utilização;
