@@ -69,16 +69,25 @@ No Taiga dividimos o projeto em 5 Sprints cada uma possui aproximadamente 30 pon
  
 A gerencia das tarefas também é feita pelo taiga, nele é possível delegar as tarefas para os integrantes do projeto. Quando o integrante Conecta no taiga é possível visualizar as tarefas que foram delegada para ele e mudar seu status de acordo com o desenvolvimento delas.Com a utilização dessa ferramenta é possível acompanhar o andamento do projeto
 
-Itens cumpridos da MPS.BR: GPR 2, GPR 3, GPR 6, GPR9, GPR 10, GPR 11,GPR 14,GPR 15.
+Itens cumpridos da MPS.BR: GPR 2, GPR 3, GPR 6, GPR9, GPR 10, GPR 11,GPR 13, GPR 14, GPR 15.
 
 ###Documento de risco do projeto
 
 Link para o documento
 A planilha de riscos é utilizada para identificar, monitorar e atualizar os riscos do projeto. A planilha é monitorada e atualizada.
-Iten cumprido da MPS.BR: GPR 7
+Item cumprido da MPS.BR: GPR 7
 
 ### Diretório de pastas
 
+Um diretório de pastas foi desenvolvido na rede da empresa como objetivo de armazenar os documentos e templetes que os funcionário precisam consultar. Só terá acesso a determinadas pastas as pessoa autorizadas pelo Gerente Geral da empresa.
+Item cumprido da MPS.BR: GPR 8
+
+### Documento de Reunião de Encerramento do Projeto
+
+Link do documento
+Nessa atividade o gerente de projetos registra os problemas considerados significativos no projeto. Nesse registro o Gerente de Projetos registra o problema ocorrido, e o que foi efetivamente feito para resolver o problema. Isso serve como histórico para próximos projetos
+
+Item cumprido da MPS.BR: GPR 16
 
 
 
