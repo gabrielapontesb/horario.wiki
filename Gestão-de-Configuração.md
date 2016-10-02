@@ -46,7 +46,7 @@ ID | Descrição |
 10| Manual do Usuário
 11| Documentos de Mundança e Manutenção
 12| Relatórios de problemas de software
-13| Ferramentas de produção de software (IDEs, compiladoresadores)
+13| Ferramentas de produção de software (IDEs, compiladores)
  
 
 ###Baseline (GCO 3)
