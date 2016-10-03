@@ -77,14 +77,29 @@ ID |Tipo | Modificação | Prioridade | Solicitante | Status | Data
 11 |Modificação | Relatórios de problemas de software e soluções | Baixa | Gabriela | Esperando aprovação | 30/09/2016
 
 
+###Auditorias de configuração (GCO 7)
+
+Para garantir que os itens de configuração estejam sempre íntegros, as auditorias serão realizadas semanalmente por um membro especialista da equipe em gestão de configuração. Elas deverão sofrer as seguintes avaliações:
+* O IC é relevante/necessário para a entrega do serviço?
+* O IC é mensurável, tem escopo definido e é possível de ser feito?
+* O IC pode ser feito dentro do prazo?
+* O IC não prejudica outros itens?
+* O IC não impacta drasticamente no custo do projeto?
+* O IC é algo que agregará valor ao produto?
+
+Caso todas essas perguntas sejam positivas, a auditoria sucede e garante que um novo item de configuração ou uma mudança poderá ser feita, garantindo a qualidade do serviço.
 
 ###Metodologia
 Para organizar as versões do trabalho termos 3 Branchs:
-* Branch Master: Que contém o código em nível de produção. O código mais maduro, que já foi testado e esta funcionando corretamente
+* Branch Master: Que contém o código em nível de produção. É o código mais maduro, que já foi testado e está funcionando corretamente
 * Branch de desenvolvimento: contém códigos que estão em nível de desenvolvimento para serem implantados.
 * Branches local: São branches para o desenvolvimento de recursos novos do projeto.
 
-A Branch Master contém o código da última entrega, que já foi testado e está funcionando corretamente. Quando um sprint começa é feito o clone da Master para a Branch de desenvolvimento, aonde as tarefa descritas no Sprint serão desenvolvidas. Cada desenvolvedor terá uma tarefa registrada no Taiga com um número associado a ela, para começar a desenvolver sua tarefa terá que baixar as atualização da Branch de desenvolvimento para sua branch local(pull) e começar a desenvolver nela, quando terminar a tarefa é necessário fazer um commit,contendo uma descrição do que foi feito e número da tarefa (dev01-descição), dar um pull para garantir que tenha a versão atualizada e adicionar sua mudanças na branch de desenvolvimento (push). Quando todas as tarefa do sprint tiverem terminadas e testadas são adicionadas na branch Master.  
+A Branch Master contém o código da última entrega, que já foi testado e está funcionando corretamente. Quando um sprint começa, é feito o clone da Master para a Branch de desenvolvimento, onde as tarefa descritas no Sprint serão desenvolvidas.
+
+Cada desenvolvedor terá uma tarefa registrada no Taiga com um número associado a ela e, para começar a desenvolver sua tarefa, terá que baixar as atualização da Branch de desenvolvimento para sua branch local (pull) e começar a desenvolver nela.
+
+Quando terminar, é necessário fazer um commit, contendo uma descrição do que foi feito e número da tarefa (dev01-descição), dar um pull para garantir que tenha a versão atualizada e adicionar sua mudanças na branch de desenvolvimento (push). Por fim, quando todas as tarefa do sprint tiverem terminadas e testadas, serão adicionadas na branch Master.  
 
 ###Arquitetura
 Conforme foi descrito na parte de Projeto detalhado, faremos a utilização de várias ferramentas diferentes para integrar as tarefas do projeto e auxiliar nossa produtividade. Nesse contexto, o projeto gira em torno do Slack, por prover integração com várias outras aplicações que estamos utilizando, e o GitHub, por ser o repositório do trabalho, com versionamento de arquivos e a wiki de relatório.
