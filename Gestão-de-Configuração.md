@@ -68,7 +68,14 @@ Com a criação e disponibilização da baseline para todos os usuários, é pos
 
 ###Modificações em itens de configuração (CGO 5 e GCO 6)
 
-As modificações de itens de configuração, assim como 
+As modificações de itens de configuração, assim como as modificações de requisitos, também devem ser controladas. Esse controle segue a tabela a seguir:
+
+ID |Tipo | Modificação | Prioridade | Solicitante | Status | Data
+---|-----|-------------|------------|-------------|--------|-------
+14 |Inclusão | Diagrama de sequência | Alta | Michelle | Aprovado | 02/10/2016
+15 |Inclusão | Manual do usuário | Média | Mateus | Aprovado | 02/10/2016
+11 |Modificação | Relatórios de problemas de software e soluções | Baixa | Gabriela | Esperando aprovação | 30/09/2016
+
 
 
 ###Metodologia
