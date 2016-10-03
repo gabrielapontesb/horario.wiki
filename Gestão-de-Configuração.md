@@ -26,7 +26,7 @@ Sob a perspectiva de desenvolvimento, a Gerência de Configuração de Software 
 
 Visto isso, concluímos que O Git permite que a equipe desenvolva o projeto de forma concorrente, evitando perdas, além de armazenar todas as modificações dos participantes. Por isso, ele foi escolhido e atende aos dois primeiros sistemas descritos acima: o de controle de versões e o de modificações. Para uma melhor gerência de configuração, aliado ao Git, foi escolhida a ferramenta Slack, sendo que toda modificação feita é automaticamente enviada a todos os membros da equipe.
 
-Já para o sistema de gerenciamento de construção será utilizado o Apache Ant... **(terminar depois)**
+Já para o sistema de gerenciamento de construção será utilizado o Apache Ant, uma ferramenta para automação de compilação na costrução do software.
 
 ###Itens de configuração - IC (GCO 2)
 
