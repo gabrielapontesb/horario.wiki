@@ -59,7 +59,9 @@ características:
 * É armazenado em um Repositório de Itens de Configuração
 * Pode ser alterado somente através de procedimentos formais de controle de mudança
 
-**fazer ilustração do baseline**
+A figura abaixo representa a baseline criada ao final da fase de codificação, considerando quatro itens de configuração. Cada item de configuração apresenta seu respectivo histórico de versões no repositório.
+
+![](https://github.com/gabrielapontesb/horario/blob/master/Documents/baseline.png)
 
 
 ###Metodologia
