@@ -66,9 +66,9 @@ características:
 Para organizar as versões do trabalho termos 3 Branchs:
 * Branch Master: Que contém o código em nível de produção. O código mais maduro, que já foi testado e esta funcionando corretamente
 * Branch de desenvolvimento: contém códigos que estão em nível de desenvolvimento para serem implantados.
-* Branches local– São branches para o desenvolvimento de recursos novos do projeto.
+* Branches local: São branches para o desenvolvimento de recursos novos do projeto.
 
-A Branch Master contém o código da última entrega, que já foi testado e está funcionando corretamente. Quando um sprint começa é feito o clone da Master para a Branch de desenvolvimento, que será desenvolvido as tarefa descritas no Sprint. Cada desenvolvedor terá uma tarefa registrada no Taiga com um número associado a ela, para começar a desenvolver sua tarefa terá que baixar as atualização da Branch de desenvolvimento para sua branch local(pull) e começar a desenvolver nela, quando terminar a tarefa é necessário fazer um commit uma descrição do que foi feito e número da tarefa (dev01-descição), dar um pull para garantir que tenha a versão atualizada e adicionar sua mudanças na branch de desenvolvimento (push). Quando todas as tarefa do sprint tiverem terminadas e testadas são adicionadas na branch Master.  
+A Branch Master contém o código da última entrega, que já foi testado e está funcionando corretamente. Quando um sprint começa é feito o clone da Master para a Branch de desenvolvimento, aonde as tarefa descritas no Sprint serão desenvolvidas. Cada desenvolvedor terá uma tarefa registrada no Taiga com um número associado a ela, para começar a desenvolver sua tarefa terá que baixar as atualização da Branch de desenvolvimento para sua branch local(pull) e começar a desenvolver nela, quando terminar a tarefa é necessário fazer um commit,contendo uma descrição do que foi feito e número da tarefa (dev01-descição), dar um pull para garantir que tenha a versão atualizada e adicionar sua mudanças na branch de desenvolvimento (push). Quando todas as tarefa do sprint tiverem terminadas e testadas são adicionadas na branch Master.  
 
 ###Arquitetura
 Descrever ferramentas e a integração dessas para a arquitetura. 
