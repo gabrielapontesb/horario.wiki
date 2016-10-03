@@ -106,4 +106,8 @@ Conforme foi descrito na parte de Projeto detalhado, faremos a utilização de v
 
 ![slack_git](https://github.com/gabrielapontesb/horario/blob/master/Documents/slack%2Bgit.jpg)
 
-[Tecnologias para utilização](https://github.com/gabrielapontesb/horario/wiki/Projeto-detalhado#descri%C3%A7%C3%A3o-da-tecnologia-utilizada)
+Como podemos ver acima, as mudanças no github são enviadas na hora para que todos os membros do slack fiquem sabendo.
+
+![](https://github.com/gabrielapontesb/horario/blob/master/Documents/slack.png) 
+
+As [Tecnologias para utilização](https://github.com/gabrielapontesb/horario/wiki/Projeto-detalhado#descri%C3%A7%C3%A3o-da-tecnologia-utilizada) estão aprofundadas no Projeto Detalhado.
