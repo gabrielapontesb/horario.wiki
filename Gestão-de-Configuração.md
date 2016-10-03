@@ -82,6 +82,6 @@ A Branch Master contém o código da última entrega, que já foi testado e est�
 ###Arquitetura
 Conforme foi descrito na parte de Projeto detalhado, faremos a utilização de várias ferramentas diferentes para integrar as tarefas do projeto e auxiliar nossa produtividade. Nesse contexto, o projeto gira em torno do Slack, por prover integração com várias outras aplicações que estamos utilizando, e o GitHub, por ser o repositório do trabalho, com versionamento de arquivos e a wiki de relatório.
 
-
+![slack_git](https://github.com/gabrielapontesb/horario/blob/master/Documents/slack%2Bgit.jpg)
 
 [Tecnologias para utilização](https://github.com/gabrielapontesb/horario/wiki/Projeto-detalhado#descri%C3%A7%C3%A3o-da-tecnologia-utilizada)
