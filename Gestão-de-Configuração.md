@@ -80,6 +80,8 @@ Para organizar as versões do trabalho termos 3 Branchs:
 A Branch Master contém o código da última entrega, que já foi testado e está funcionando corretamente. Quando um sprint começa é feito o clone da Master para a Branch de desenvolvimento, aonde as tarefa descritas no Sprint serão desenvolvidas. Cada desenvolvedor terá uma tarefa registrada no Taiga com um número associado a ela, para começar a desenvolver sua tarefa terá que baixar as atualização da Branch de desenvolvimento para sua branch local(pull) e começar a desenvolver nela, quando terminar a tarefa é necessário fazer um commit,contendo uma descrição do que foi feito e número da tarefa (dev01-descição), dar um pull para garantir que tenha a versão atualizada e adicionar sua mudanças na branch de desenvolvimento (push). Quando todas as tarefa do sprint tiverem terminadas e testadas são adicionadas na branch Master.  
 
 ###Arquitetura
-Conforme foi descrito na parte de Projeto detalhado, faremos a utilização de várias ferramentas diferentes para integrar as tarefas do projeto e auxiliar nossa produtividade. Nesse contexto, o Slack aparece com destaque por prover integração com várias outras aplicações, entre elas GitHub e Taiga, que estamos utilizando.
+Conforme foi descrito na parte de Projeto detalhado, faremos a utilização de várias ferramentas diferentes para integrar as tarefas do projeto e auxiliar nossa produtividade. Nesse contexto, o projeto gira em torno do Slack, por prover integração com várias outras aplicações que estamos utilizando, e o GitHub, por ser o repositório do trabalho, com versionamento de arquivos e a wiki de relatório.
+
+
 
 [Tecnologias para utilização](https://github.com/gabrielapontesb/horario/wiki/Projeto-detalhado#descri%C3%A7%C3%A3o-da-tecnologia-utilizada)
