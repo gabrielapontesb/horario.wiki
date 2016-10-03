@@ -83,4 +83,13 @@ E assim, obter uma prévia do seu horário para aquele semestre:
 Este seção apresentou algumas das telas do sistema, mostrando as funcionalidades mais diversas e abstraindo muitas telas de cadastro.
 
 ##Descrição dos padrões de projeto utilizados: 
- justificativa da utilização do padrão e não utilização;
+Padrões de projetos que serão implementados:
+
+* Data Access Object (DAO) - A implementação do padrão DAO será feita para isolar as operações de acesso
+aos dados da aplicação, definir as operações a serem implementadas em uma classe concreta e realizar o acesso ao armazenamento de dados.
+
+* Composite - Teremos no projeto a utilização de objetos do mesmo tipo (subclasses) em uma estrutura hierárquica, como por exemplo, Pessoa, Aluno e Professor. Com esse padrão poderemos nos referir a esses objetos como Pessoa.
+
+* Singleton - É necessário garantir que o acesso de uma conta seja único, principalmente para usuários com papel de coordenador, para garantir a integridade dos dados. Sendo assim, esse padrão vai verificar se, ao fazer login, uma instância daquele objeto está logada.
+
+* Observer - Com este padrão vamos garantir que os professores sejam notificados sempre que houver mudanças nas suas escalas de aulas.
