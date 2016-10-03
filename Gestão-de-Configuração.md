@@ -62,6 +62,14 @@ características:
 **fazer ilustração do baseline**
 
 ###Metodologia
+Para organizar as versões do trabalho termos duas Branchs:
+*Branch Master: Que contém o código em nível de produção. O código mais maduro, que já foi testado e esta funcionando corretamente
+*Branch de desenvolvimento: contém códigos que estão em nível de desenvolvimento para serem implantados.Que serão testados será acrescentado a branch master
+*Branches local– São branches que tem o desenvolvimento de recursos novos para o projeto.
+
+ É a branch que contém código em nível de produção, ou seja, o código mais maduro existente na sua aplicação. Todo o código novo produzido eventualmente é juntado com a branch master, em algum momento do desenvolvimento;
+
+ 
 Descrever metodologias e políticas que serão usadas para realizar a gestão de configuração como, por exemplo, gitflow, rastreabilidade de requisitos e mudanças. É necessário descrever em detalhes os procedimentos.
 
 
