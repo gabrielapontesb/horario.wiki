@@ -49,7 +49,7 @@ ID | Descrição |
 13| Ferramentas de produção de software (IDEs, compiladores)
  
 
-###Baseline (GCO 3)
+###Baseline (GCO 3 e GCO 4)
 
 Uma Linha de Referência (baseline) é um conceito de Gerenciamento de Configuração de Software que ajuda a controlar as mudanças sem impedir seriamente as mudanças justificáveis.
 Um item de configuração de software que passou por um baseline possui as seguintes
@@ -62,6 +62,13 @@ características:
 A figura abaixo representa a baseline criada ao final da fase de codificação, considerando quatro itens de configuração. Cada item de configuração apresenta seu respectivo histórico de versões no repositório.
 
 ![](https://github.com/gabrielapontesb/horario/blob/master/Documents/baseline.png)
+
+Com a criação e disponibilização da baseline para todos os usuários, é possível acompanhar o status de todos os itens de configuração, cumprindo também o requisito da GCO 4.
+
+
+###Modificações em itens de configuração (CGO 5 e GCO 6)
+
+As modificações de itens de configuração, assim como 
 
 
 ###Metodologia
