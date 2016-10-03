@@ -65,11 +65,10 @@ características:
 ###Metodologia
 Para organizar as versões do trabalho termos 3 Branchs:
 * Branch Master: Que contém o código em nível de produção. O código mais maduro, que já foi testado e esta funcionando corretamente
-* Branch de desenvolvimento: contém códigos que estão em nível de desenvolvimento para serem implantados.Que serão testados será acrescentado a branch master
-* Branches local– São branches que tem o desenvolvimento de recursos novos para o projeto.
+* Branch de desenvolvimento: contém códigos que estão em nível de desenvolvimento para serem implantados.
+* Branches local– São branches para o desenvolvimento de recursos novos do projeto.
 
-Na Branch Master contém o código da última entrega, que já foi testado e esta funcionando corretamente. Quando um sprint começa é feito o clone da Master para a Branch de desenvolvimento, que será desenvolvido as tarefa descritas no Sprint. Cada desenvolvedor terá uma tarefa registrada no Taiga com um número associado a ela, para começar a desenvolver sua tarefa terá que baixar as atualização da Branch de desenvolvimento para sua branch localv(pull) e começa a desenvolver nela, quando termina a tarefa é necessário fazer um commit com o número da tarefa e uma descrição do que foi feito, depois dar um pull para garantir que tenha a versão atualizada e adicionar sua mudanças na branch de desenvolvimento (push). Quando todas as tarefa do sprint tiverem terminadas e testadas são adicionadas na branch Master.  
-
+A Branch Master contém o código da última entrega, que já foi testado e está funcionando corretamente. Quando um sprint começa é feito o clone da Master para a Branch de desenvolvimento, que será desenvolvido as tarefa descritas no Sprint. Cada desenvolvedor terá uma tarefa registrada no Taiga com um número associado a ela, para começar a desenvolver sua tarefa terá que baixar as atualização da Branch de desenvolvimento para sua branch local(pull) e começar a desenvolver nela, quando terminar a tarefa é necessário fazer um commit uma descrição do que foi feito e número da tarefa (dev01-descição), dar um pull para garantir que tenha a versão atualizada e adicionar sua mudanças na branch de desenvolvimento (push). Quando todas as tarefa do sprint tiverem terminadas e testadas são adicionadas na branch Master.  
 
 ###Arquitetura
 Descrever ferramentas e a integração dessas para a arquitetura. 
