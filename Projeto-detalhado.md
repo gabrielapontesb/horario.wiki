@@ -1,5 +1,3 @@
-##Diagramas para exemplificar a solução
- pode ser utilizado a linguagem UML.
 ##Personas: 
 Para este projeto, selecionamos três papéis principais, que acreditamos serem os mais interessados e envolvidos pelo sistema.
 São eles, o papel do coordenador de curso, que precisa gerar o quadro de horários dos semestres, o papel do professor, que precisa de alocações adequadas à seus horários, e o aluno, que gosta de se planejar antes do período de matrícula para, quem sabe, discutir eventuais mudanças. 
@@ -93,3 +91,9 @@ aos dados da aplicação, definir as operações a serem implementadas em uma cl
 * Singleton - É necessário garantir que o acesso de uma conta seja único, principalmente para usuários com papel de coordenador, para garantir a integridade dos dados. Sendo assim, esse padrão vai verificar se, ao fazer login, uma instância daquele objeto está logada.
 
 * Observer - Com este padrão vamos garantir que os professores sejam notificados sempre que houver mudanças nas suas escalas de aulas.
+
+##Diagramas para exemplificar a solução
+
+Para exemplificar uma solução abstraída para o sistema proposto, apresentamos o seuginte diagrama:
+
+![solucao](https://github.com/gabrielapontesb/horario/blob/master/Documents/DiagramaSolucao.png)
