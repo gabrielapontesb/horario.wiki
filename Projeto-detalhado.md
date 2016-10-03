@@ -82,7 +82,7 @@ E assim, obter uma prévia do seu horário para aquele semestre:
 
 Este seção apresentou algumas das telas do sistema, mostrando as funcionalidades mais diversas e abstraindo muitas telas de cadastro.
 
-##Descrição dos padrões de projeto utilizados: 
+##Descrição dos padrões de projeto a serem utilizados: 
 Padrões de projetos que serão implementados:
 
 * Data Access Object (DAO) - A implementação do padrão DAO será feita para isolar as operações de acesso
