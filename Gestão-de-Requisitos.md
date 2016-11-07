@@ -59,7 +59,7 @@ Além de demandar tempo e esforço, como dito acima, a necessidade do projeto ta
 ### 3. Diagramas para exemplificar o domínio (GRE 2)
 
 #### Diagrama de classes
-![](https://github.com/gabrielapontesb/horario/blob/master/Documents/diagrama_dominio.jpg)
+![](https://github.com/gabrielapontesb/horario/blob/master/Documents/diagrama_dominio-v2.jpg)
 
 
 #### Diagrama de casos de uso
